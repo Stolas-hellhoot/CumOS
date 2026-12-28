@@ -1,11 +1,7 @@
-# [CumOS]
+# CumOS
 
 <p align="center">
   <b>An operating system with absolutely no reason to exist.</b>
-</p>
-
-<p align="center">
-  <img src="assets/logo.png" width="180" alt="[DISTRO NAME] Logo">
 </p>
 
 <p align="center">
@@ -16,7 +12,7 @@
   ![Status](https://img.shields.io/badge/status-experimental-orange)
   ![Base](https://img.shields.io/badge/base-Arch_Linux-1793D1)
   ![Desktop](https://img.shields.io/badge/desktop-KDE_Plasma-1D99F3)
-  ![License](https://img.shields.io/badge/license-TBD-lightgrey)
+  ![License] (https://img.shields.io/badge/license-TBD-lightgrey)
 </p>
 
 ---
