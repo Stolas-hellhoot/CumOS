@@ -8,13 +8,6 @@
   <i>Built on Arch Linux. Powered by questionable decisions.</i>
 </p>
 
-<p align="center">
-  ![Status](https://img.shields.io/badge/status-experimental-orange)
-  ![Base](https://img.shields.io/badge/base-Arch_Linux-1793D1)
-  ![Desktop](https://img.shields.io/badge/desktop-KDE_Plasma-1D99F3)
-  ![License] (https://img.shields.io/badge/license-TBD-lightgrey)
-</p>
-
 ---
 
 ## What is [CumOS]?
